@@ -1,0 +1,65 @@
+{
+  "tests": [
+    {
+      "test": "actual Excel upload totals",
+      "passed": true,
+      "detail": "{'total': 42, 'overdue': 24, 'actionable_items': 19, 'ready_groups': 11, 'held_groups': 3, 'groups': 14, 'issues': 5, 'by_stage': {'escalate': 4, 'firm': 7, 'friendly': 8, 'wait': 4, 'not_due': 9, 'received': 7, 'no_due_date': 1, 'cancelled': 1, 'invalid': 1}}"
+    },
+    {
+      "test": "real AI Daniel Cho",
+      "passed": true,
+      "detail": "friendly; Local TF-IDF classifier \u00b7 guided drafting; 0 retries"
+    },
+    {
+      "test": "friendly source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "real AI Sofia Marchetti",
+      "passed": true,
+      "detail": "firm; Local TF-IDF classifier \u00b7 guided drafting; 0 retries"
+    },
+    {
+      "test": "firm source and ask",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "approval recorded, no count change",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "received removes from overdue and draft",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "real AI Avery Stone",
+      "passed": true,
+      "detail": "escalate; Local TF-IDF classifier \u00b7 guided drafting; 0 retries"
+    },
+    {
+      "test": "mixed escalation one draft with 4 IDs and contact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "missing CC holds",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "actual exported received workbook",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "browser JS errors zero",
+      "passed": true,
+      "detail": "[]"
+    }
+  ],
+  "javascript_errors": []
+}

@@ -1,0 +1,56 @@
+[
+  {"case":"A","statements":[
+    ["OI-001","OI-001 is delayed pending sign-off from our engineer."],
+    ["OI-002","I uploaded OI-002 to your portal this morning."],
+    ["OI-004","We'll send OI-004 by Friday."]
+  ]},
+  {"case":"B","statements":[
+    ["OI-003","The update for OI-003 is attached."],
+    ["OI-004","Our finance lead is still reviewing OI-004 so it will be late."]
+  ]},
+  {"case":"C","statements":[
+    ["OI-004","I sent you OI-004 by email."],
+    ["OI-002","I'll drop off OI-002 tomorrow."],
+    ["OI-003","OI-003 is on hold."]
+  ]},
+  {"case":"D","statements":[
+    ["OI-002","The revised grading plan is in the shared folder."],
+    ["OI-001","I'll send the response to Town engineering comments this afternoon."],
+    ["OI-003","The servicing brief update is waiting on one more signature."]
+  ]},
+  {"case":"E","statements":[
+    ["OI-004","I've enclosed the fee proposal for detailed design."],
+    ["OI-003","I'll forward the servicing brief by Tuesday."]
+  ]},
+  {"case":"F","statements":[
+    ["OI-001","The response to Town engineering comments is attached."],
+    ["OI-002","The grading plan is delayed."],
+    ["OI-004","I'll email the fee proposal tomorrow."]
+  ]},
+  {"case":"G","statements":[
+    ["OI-002","I've attached sheet C-201."],
+    ["OI-003","The Birch report is running late."]
+  ]},
+  {"case":"H","statements":[
+    ["OI-004","We'll have the Cedar quote to you by Monday."],
+    ["OI-001","I sent our second stormwater response to the Town."],
+    ["OI-002","I uploaded the revised grading plan as well."]
+  ]},
+  {"case":"I","statements":[
+    [null,"One of the Alder items is attached."],
+    ["OI-003","I'll send the servicing brief update on Wednesday."]
+  ]},
+  {"case":"J","statements":[
+    [null,"I've re-sent OI-042 for your records."],
+    ["OI-004","The fee proposal is on hold."]
+  ]},
+  {"case":"K","statements":[
+    [null,"OI-001 and OI-002 were both submitted."],
+    ["OI-003","OI-003 is delayed."],
+    ["OI-004","OI-004 is attached."]
+  ]},
+  {"case":"L","statements":[
+    [null,"The revised grading plan for OI-004 is attached."],
+    ["OI-001","I'll send OI-001 after lunch."]
+  ]}
+]

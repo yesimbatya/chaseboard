@@ -1,0 +1,276 @@
+document	drawing	Electrical drawing set for the garage
+document	drawing	Ceiling plans and reflected lighting layout
+document	drawing	Courtyard grading plan
+document	drawing	Freehand sketches of the duct connection
+document	drawing	Excavation shoring drawings
+document	drawing	Retaining wall section and construction details
+document	drawing	Panel layout and dimensioned elevations
+document	drawing	Shop drawings for glass partitions
+document	drawing	Foundation plan and sections
+document	drawing	Washroom tile layout
+document	drawing	Parking circulation sketch
+document	drawing	Partition head detail
+document	drawing	Fabrication drawing for louvre screen
+document	drawing	Roof framing plan
+document	drawing	Loading bay elevations
+document	drawing	As built drawings for utility trench
+document	report	Acoustic study with field measurements
+document	report	Condition assessment for existing walls
+document	report	Post installation test results
+document	report	Soil analysis report
+document	report	Weekly site inspection report
+document	report	Laboratory results for the slab
+document	report	Transport feasibility study
+document	report	Contamination assessment
+document	report	Monthly safety audit report
+document	report	Engineering report on cladding performance
+document	report	Envelope leakage test report
+document	report	Assessment of existing utilities
+document	report	Structural analysis of the floor
+document	report	Monitoring results
+document	report	Environmental study for the brownfield lot
+document	report	Written findings from the inspection
+document	authorization	Fire inspection sign off
+document	authorization	Project owner approval to proceed
+document	authorization	Signed release for the test area
+document	authorization	Electrical safety certificate
+document	authorization	Occupancy permit
+document	authorization	Authorization to remove scaffolding
+document	authorization	Consent from the adjacent owner
+document	authorization	Approval of material substitution
+document	authorization	Signoff for handover
+document	authorization	Certificate of completion
+document	authorization	Client acceptance of the mockup
+document	authorization	Excavation permit from the city
+document	authorization	Engineer sign-off on load capacity
+document	authorization	Formal authorization for access
+document	authorization	Approval letter for the revised design
+document	authorization	Signed consent for weekend work
+document	quote	Unit rates for brick repair
+document	quote	Paving contractor bid
+document	quote	Updated pricing for metal doors
+document	quote	Cost estimate for the insulation upgrade
+document	quote	Quotation for temporary power
+document	quote	Fee proposal for surveying services
+document	quote	Quote for extra railings
+document	quote	Tender price for concrete supply
+document	quote	Pricing breakdown for stage works
+document	quote	Updated bid for fencing
+document	quote	Construction cost estimate
+document	quote	Quote for replacement fittings
+document	quote	Fee proposal for landscape services
+document	quote	Price and labour rates for patching
+document	quote	Written quotation for crane rental
+document	quote	Budget estimate for mechanical repairs
+document	schedule	Construction schedule
+document	schedule	Updated project timeline
+document	schedule	Material delivery dates
+document	schedule	Procurement timetable
+document	schedule	Testing and commissioning schedule
+document	schedule	Phasing sequence for driveway work
+document	schedule	Floor finish schedule
+document	schedule	Glazing production timeline
+document	schedule	Client move in dates
+document	schedule	Schedule of interior finishes
+document	schedule	Revised handover programme
+document	schedule	Equipment schedule
+document	schedule	Lookahead programme for site operations
+document	schedule	Work sequence and milestone dates
+document	schedule	Shop fabrication timetable
+document	schedule	Delivery schedule for fixtures
+document	correspondence	Written answers to design questions
+document	correspondence	Owner comments on the material sample
+document	correspondence	Reply to the coordination query
+document	correspondence	Clarification of the waterproofing scope
+document	correspondence	Consultant response to the RFI
+document	correspondence	Team feedback on the finish options
+document	correspondence	Responses to outstanding technical queries
+document	correspondence	Comments on the entrance canopy
+document	correspondence	Written answer on electrical clearances
+document	correspondence	Reply to the installer questions
+document	correspondence	Cost consultant feedback
+document	correspondence	RFI clarification on pipe routing
+document	correspondence	Client comments for the design team
+document	correspondence	Formal response to the site question
+document	correspondence	Answer to the supplier query
+document	correspondence	Clarifications requested by engineer
+context	input	Waiting for information from the client
+context	input	Missing supporting paperwork
+context	input	Need more details before proceeding
+context	input	Awaiting measurements from site
+context	input	Paused pending additional information
+context	input	Needs dimensions from the owner
+context	input	Still waiting on input
+context	input	Missing the latest specifications
+context	input	Awaiting supporting documents
+context	input	Need answers from engineering
+context	input	Waiting on confirmation
+context	input	Pending input from another discipline
+context	timing	Expected to arrive this month
+context	timing	Target moved back
+context	timing	Promised an update
+context	timing	Agreed on a revised deadline
+context	timing	Could slip past the target
+context	timing	Delivery delayed by the supplier
+context	timing	Planning to submit early
+context	timing	Expected delivery has slipped
+context	timing	Promised to send shortly
+context	timing	Another delay reported
+context	timing	Previous estimate was last week
+context	timing	Team agreed to send after lunch
+context	revision	Changes requested by reviewer
+context	revision	Minor corrections in progress
+context	revision	New revision underway
+context	revision	Returned for edits
+context	revision	Markups sent for correction
+context	revision	Please amend the previous version
+context	revision	Reworking a detail
+context	revision	Requires revision before issue
+context	revision	Edits requested in review
+context	revision	Design changes still open
+context	revision	Returned with redlines
+context	revision	Corrected version needed
+context	review	Application for site access
+context	review	Design review meeting
+context	review	Authority submission
+context	review	Building consent
+context	review	Council approval
+context	review	Peer review
+context	review	Permit application
+context	review	Client acceptance
+context	review	Permit filing
+context	review	Submission for regulator approval
+context	review	Board review package
+context	review	Licence application
+context	work	Installation of the hoist
+context	work	Site mobilization
+context	work	Construction start
+context	work	Excavation crew
+context	work	Cladding installation
+context	work	Final inspection
+context	work	Concrete placement
+context	work	Work on site
+context	work	Inspection of the trenches
+context	work	Start of foundation work
+context	work	Construction sequencing
+context	work	Crew mobilization
+context	purchase	Release of material order
+context	purchase	Subcontract award
+context	purchase	Procurement of finishes
+context	purchase	Contract signing
+context	purchase	Tender issue
+context	purchase	Purchase of lighting fixtures
+context	purchase	Equipment order
+context	purchase	Supplier selection
+context	purchase	Award of the trade contract
+context	purchase	Tender closing
+context	purchase	Procurement of steel
+context	purchase	Purchase order release
+document	drawing	Shop drawing for window frame
+document	drawing	Coordinated ceiling plan
+document	drawing	Sketch of panel fastening
+document	drawing	Drainage layout
+document	drawing	Landscape drawing package
+document	drawing	Exterior elevations and dimensions
+document	drawing	Interior details and sections
+document	drawing	Masonry construction detail
+document	drawing	Bridge support section
+document	drawing	Plan and elevation of exterior gate
+document	report	Monitoring study
+document	report	Lab test results
+document	report	Annual audit report
+document	report	Risk analysis
+document	report	Field audit findings
+document	report	Air quality assessment
+document	report	Stormwater study and analysis
+document	report	Review findings for the subcontractor
+document	report	Inspection report
+document	report	Written safety audit
+document	authorization	Final signoff
+document	authorization	Building permit
+document	authorization	Connection authorization
+document	authorization	Written consent
+document	authorization	Fire certificate and sign off
+document	authorization	Sign-off by the city
+document	authorization	Work permit renewal
+document	authorization	Acceptance of paint sample
+document	authorization	Approval for payment
+document	authorization	Acceptance letter and authorization
+document	quote	Budget pricing
+document	quote	Proposal for consulting fees
+document	quote	Electrical labour rates
+document	quote	Cladding quotation
+document	quote	Concrete supply quote
+document	quote	Signage bid
+document	quote	Demolition cost estimate
+document	quote	Material price list
+document	quote	Excavation tender and bid
+document	quote	Price proposal
+document	schedule	Updated schedule for roof access
+document	schedule	Timeline for testing
+document	schedule	Project programme
+document	schedule	Sequence of work
+document	schedule	Production timetable
+document	schedule	Delivery date for custom panels
+document	schedule	Repair timeline
+document	schedule	Work programme update
+document	schedule	Site access timetable
+document	schedule	Door schedule
+document	correspondence	Reply about masonry anchor
+document	correspondence	Client feedback
+document	correspondence	RFI response
+document	correspondence	Clarification request
+document	correspondence	Replies to technical questions
+document	correspondence	Engineer comments on revisions
+document	correspondence	Feedback and suggestions
+document	correspondence	Outstanding answers
+document	correspondence	RFI on drawing coordination
+document	correspondence	Responses to design comments
+context	input	Waiting for field measurements
+context	input	Need more information
+context	input	Pending survey input
+context	input	Measurements missing
+context	input	Awaiting confirmation
+context	input	Supporting information needed
+context	input	Additional input requested
+context	input	Waiting for documents
+context	timing	Delay expected
+context	timing	A later deadline agreed
+context	timing	Submission delayed
+context	timing	Promised to deliver soon
+context	timing	Target date slipped
+context	timing	Short delay
+context	timing	Delivery date moved
+context	timing	Previous deadline slipped
+context	revision	Working on corrections
+context	revision	More edits needed
+context	revision	Redlines to be resolved
+context	revision	Amend and return
+context	revision	Revision requested
+context	revision	Change in progress
+context	revision	Markups returned
+context	revision	Please amend the details
+context	review	Final approval
+context	review	Permit review
+context	review	Submission to the city
+context	review	Building permit
+context	review	Consent application
+context	review	Acceptance by the authority
+context	review	Review board
+context	review	Planning consent
+context	work	Start of site operations
+context	work	Installation
+context	work	Field inspection
+context	work	Concrete work
+context	work	Mobilization of trades
+context	work	Construction crew
+context	work	Excavation on site
+context	work	Concrete placement inspection
+context	purchase	Tender award
+context	purchase	Order of materials
+context	purchase	Contract selection
+context	purchase	Signed purchase agreement
+context	purchase	Subcontract procurement
+context	purchase	Release for purchase
+context	purchase	Tender package
+context	purchase	Material procurement

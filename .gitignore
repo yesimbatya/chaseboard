@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+*.gguf
+*.env
+.env*
+runtime/
+.DS_Store
+
+.models/
+*.xlsx.part
+*.gguf.part
+*.mp4
+*.webm
+qa-blind/
+reviewed-register.xlsx

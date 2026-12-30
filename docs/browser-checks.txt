@@ -1,0 +1,77 @@
+PASS actual Excel filename visible in toast
+PASS overview summary
+PASS project groups
+PASS person groups
+PASS 4 Avery rows
+PASS 11 Alder rows
+PASS 4 upcoming and no missing dates
+PASS Daniel Cho selected
+PASS Sofia Marchetti selected
+PASS friendly firm side by side
+PASS invalid prose blocked, fix possible
+PASS approval lock
+PASS receive and count change
+PASS export received + no send
+PASS edit persists into history
+PASS Avery Stone selected
+PASS mixed sender initially blank
+PASS mixed sender selection required
+PASS Avery 4 and Renee cc
+PASS reply ambiguous
+PASS reply specific
+PASS suggestions never auto-receive
+PASS Omar Haddad selected
+PASS held disabled
+PASS bad correction rejected
+PASS CC correction unblocked group
+PASS skip restored and stale draft removed
+PASS mobile legible headings and only table scrolls
+PASS can scroll to last register column
+PASS settings 10 day change
+PASS CC correction saved
+PASS settings persisted
+PASS invalid upload does not lose work
+PASS export reopened, receipt/interval unchanged
+PASS zero JS errors
+PASS bulk created 10 single-requester drafts
+PASS all three holds remain
+PASS Avery excluded as two requesters
+PASS edits survive changing person
+PASS held filter changes composer
+PASS native export confirmation explains exclusion
+PASS decline prevents export and keeps edits
+PASS accept makes exactly one file without discarding browser edits
+PASS accepted export contains only the server-saved draft
+PASS approval count
+PASS ready excludes approved groups
+PASS ready filter excludes approved
+PASS AI reported + manual confirmation received
+PASS five issues rows
+PASS parallel review stale approval blocked
+PASS zero JS errors
+PASS real guided drafts compared by stage
+PASS live source errors and valid edit without side effects
+PASS approval undo isolated to recipient, edits retained and activity recorded
+PASS preview matches change, undo restores policy and review work
+PASS 360px touch navigation, filter headings, receipt and undo
+PASS prepare comparison creates just the two requested drafts
+PASS keyboard search opens the correct source row and recipient
+PASS full email preview on three widths includes all four items, recipient copy and unsaved edit
+PASS 1440px desktop four overdue site plan inputs, three contacts and exact register IDs
+PASS 1440px desktop dependency to source rows to item detail and back
+PASS 1440px desktop user-entered email and date fix all matching cells in exported Excel
+PASS 1440px desktop undo correction restores blank source cells and records the reversal
+PASS 1440px desktop Tomas and Bianca see only eligible items, excluded items have reasons
+PASS 1440px desktop one reply matched to three separate items without changing the register
+PASS 1440px desktop leaving a file open and inspecting test results preserve the reply and all three matches
+PASS 1440px desktop verified receipt updates overdue count, remaining items and dependency
+PASS 1440px desktop undo receipt restores exact prior draft, all four inputs and all other rows
+PASS 360px touch four overdue site plan inputs, three contacts and exact register IDs
+PASS 360px touch dependency to source rows to item detail and back
+PASS 360px touch user-entered email and date fix all matching cells in exported Excel
+PASS 360px touch undo correction restores blank source cells and records the reversal
+PASS 360px touch Tomas and Bianca see only eligible items, excluded items have reasons
+PASS 360px touch one reply matched to three separate items without changing the register
+PASS 360px touch leaving a file open and inspecting test results preserve the reply and all three matches
+PASS 360px touch verified receipt updates overdue count, remaining items and dependency
+PASS 360px touch undo receipt restores exact prior draft, all four inputs and all other rows

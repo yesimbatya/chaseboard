@@ -1,0 +1,848 @@
+{
+  "total": 80,
+  "preselected": {
+    "id": "OI-007",
+    "item": "Coordinated floor plans, levels 2 to 6",
+    "project": "Project Alder",
+    "status": "Open"
+  },
+  "exposed_regression": true,
+  "sha256": {
+    "reply-floor-plans.tsv": "d228deec963c85df938576f78293c867fd0a0790c77042a362109b4c1c41b235",
+    "reply-training.tsv": "4446d21553ff07a410eab2d8d856d0d3d682eff31f074ad527342f6834090de7",
+    "replies.py": "412d518fb9fc8ce16b744e3c73ae01e94fb8f6b7d1870c3d087d0447622781b0",
+    "benchmark.py": "ca9c081523325f6b4e862195594fa69aa7e12264714834e99a3a661338e62b16"
+  },
+  "matches_frozen": true,
+  "model": {
+    "correct": 30,
+    "suggestions": 10,
+    "correct_suggestions": 10,
+    "false_delivery": 0,
+    "by_class": {
+      "reported_received": {
+        "correct": 2,
+        "total": 20
+      },
+      "delayed": {
+        "correct": 5,
+        "total": 20
+      },
+      "promised": {
+        "correct": 3,
+        "total": 20
+      },
+      "review": {
+        "correct": 20,
+        "total": 20
+      }
+    },
+    "confusion": {
+      "reported_received": {
+        "reported_received": 2,
+        "delayed": 0,
+        "promised": 0,
+        "review": 18
+      },
+      "delayed": {
+        "reported_received": 0,
+        "delayed": 5,
+        "promised": 0,
+        "review": 15
+      },
+      "promised": {
+        "reported_received": 0,
+        "delayed": 0,
+        "promised": 3,
+        "review": 17
+      },
+      "review": {
+        "reported_received": 0,
+        "delayed": 0,
+        "promised": 0,
+        "review": 20
+      }
+    },
+    "errors": [
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "The download link below has the coordinated floor plans, levels 2 to 6."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "There's a hold on the coordinated plans owing to a clash at the stairs."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "The package for OI-007 will be sent to you separately."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "No access to the project folder and the files are too big to email. Can't send them at the moment."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "The revised layouts came in too late for us to get these out as scheduled."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "We've issued 2, 3, 4, 5 and 6 to your team."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "We're issuing those to you at 3 today."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "Yep, I’ll drop the set at your trailer after the site walk."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "We'll get those across to you, just sorting out the file names."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "I put them in the folder you gave us. They're all there."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "I emailed you the full set yesterday around 4. Did it come through?"
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Still short the mechanical markups, so we're stuck on this one."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "The coordinated plans for L2–L6 went to you under transmittal 38."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "I'll share a download link with you once I'm back at my desk."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Those went out to you with the minutes last week."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "The latest grid change has put us two days behind on the floor plans."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Sorry for the slow reply, I sent those to you on Tuesday."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "You'll get the lot from me on Friday, PDF and CAD."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "No luck getting the drawings to you yet. Your mail server keeps bouncing them back."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "I’m going to upload all five to your folder tonight."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Alder floor plans are on the project site now, all requested levels. You can pull them anytime."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "I couriered the complete set to you Friday."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "OI-007 is in the shared drive and ready for you to download."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "The issue date for OI-007 has slipped to Monday."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "re-sent to your email just now, all 5 in one pdf"
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Upload failed again. I can't get these over to you."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "We missed the noon cutoff for getting you the drawings."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "Yes, I’ll see that you get a copy."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "You’ve got access now. The whole package is under Shared Drawings."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Hi, attached are the coordinated plans for floors 2 through 6. Thanks."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "can do, i'll fire those over in a bit"
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "I’ll put the coordinated plans on Procore for you first thing Monday."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Architect has asked us to hold off issuing until further notice."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "We’ll have the coordinated floor plans for levels 2 to 6 in your inbox by Thursday."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "Our office will email you the drawings before lunch."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Check your inbox please, I sent the plans in two emails due to size."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "You were copied on our issue of the full package last night."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "We dropped a paper copy of all five plans at your site office before lunch."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "We had to push the release back a week."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "Count on us to send you all five plans this afternoon."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "All five are up in your Procore folder now."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "These are overdue on our end. My apologies."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Just forwarded you the lot."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "Will forward shortly, thanks."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Not going to have those to you on time, unfortunately."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "I'll get you the entire package in the morning."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "I'll send 2 and 3 before noon and the other three to you by 4."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Our coordinator is off sick and there's no one else here who can publish the set."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "We'll resend the complete set to your new address."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Our PDF export keeps dropping the notes, which is holding up the package."
+      }
+    ]
+  },
+  "baseline": {
+    "correct": 45,
+    "suggestions": 45,
+    "correct_suggestions": 33,
+    "false_delivery": 3,
+    "by_class": {
+      "reported_received": {
+        "correct": 11,
+        "total": 20
+      },
+      "delayed": {
+        "correct": 4,
+        "total": 20
+      },
+      "promised": {
+        "correct": 18,
+        "total": 20
+      },
+      "review": {
+        "correct": 12,
+        "total": 20
+      }
+    },
+    "confusion": {
+      "reported_received": {
+        "reported_received": 11,
+        "delayed": 0,
+        "promised": 1,
+        "review": 8
+      },
+      "delayed": {
+        "reported_received": 0,
+        "delayed": 4,
+        "promised": 3,
+        "review": 13
+      },
+      "promised": {
+        "reported_received": 0,
+        "delayed": 0,
+        "promised": 18,
+        "review": 2
+      },
+      "review": {
+        "reported_received": 3,
+        "delayed": 0,
+        "promised": 5,
+        "review": 12
+      }
+    },
+    "errors": [
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "The download link below has the coordinated floor plans, levels 2 to 6."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "There's a hold on the coordinated plans owing to a clash at the stairs."
+      },
+      {
+        "expected": "review",
+        "predicted": "promised",
+        "text": "We can email them if you like."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "The revised layouts came in too late for us to get these out as scheduled."
+      },
+      {
+        "expected": "review",
+        "predicted": "promised",
+        "text": "I’ll check with drafting and get back to you."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "We're issuing those to you at 3 today."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "we're behind on alder, today's issue is off"
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "I put them in the folder you gave us. They're all there."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "I emailed you the full set yesterday around 4. Did it come through?"
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Still short the mechanical markups, so we're stuck on this one."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "The coordinated plans for L2–L6 went to you under transmittal 38."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Those went out to you with the minutes last week."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "The latest grid change has put us two days behind on the floor plans."
+      },
+      {
+        "expected": "review",
+        "predicted": "promised",
+        "text": "I’ll send you the plans for levels 3 through 6 after lunch."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "No luck getting the drawings to you yet. Your mail server keeps bouncing them back."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "promised",
+        "text": "Alder floor plans are on the project site now, all requested levels. You can pull them anytime."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "I couriered the complete set to you Friday."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "The issue date for OI-007 has slipped to Monday."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "We missed the noon cutoff for getting you the drawings."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "promised",
+        "text": "Sorry, we won't make Friday for this set."
+      },
+      {
+        "expected": "review",
+        "predicted": "reported_received",
+        "text": "We sent the package to the steel detailer yesterday."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "We're running a day late on those."
+      },
+      {
+        "expected": "review",
+        "predicted": "promised",
+        "text": "Should be in the shared folder somewhere."
+      },
+      {
+        "expected": "review",
+        "predicted": "promised",
+        "text": "I'll finish the coordination tomorrow morning."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Architect has asked us to hold off issuing until further notice."
+      },
+      {
+        "expected": "review",
+        "predicted": "reported_received",
+        "text": "Sent you the full set yesterday. Correction, that was for another job."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "You were copied on our issue of the full package last night."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "We had to push the release back a week."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "Count on us to send you all five plans this afternoon."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "All five are up in your Procore folder now."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "These are overdue on our end. My apologies."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "promised",
+        "text": "Not going to have those to you on time, unfortunately."
+      },
+      {
+        "expected": "review",
+        "predicted": "reported_received",
+        "text": "Levels 2 and 3 attached."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "promised",
+        "text": "Our coordinator is off sick and there's no one else here who can publish the set."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Our PDF export keeps dropping the notes, which is holding up the package."
+      }
+    ]
+  },
+  "whole_message": {
+    "correct": 30,
+    "suggestions": 10,
+    "correct_suggestions": 10,
+    "false_delivery": 0,
+    "by_class": {
+      "reported_received": {
+        "correct": 2,
+        "total": 20
+      },
+      "delayed": {
+        "correct": 5,
+        "total": 20
+      },
+      "promised": {
+        "correct": 3,
+        "total": 20
+      },
+      "review": {
+        "correct": 20,
+        "total": 20
+      }
+    },
+    "confusion": {
+      "reported_received": {
+        "reported_received": 2,
+        "delayed": 0,
+        "promised": 0,
+        "review": 18
+      },
+      "delayed": {
+        "reported_received": 0,
+        "delayed": 5,
+        "promised": 0,
+        "review": 15
+      },
+      "promised": {
+        "reported_received": 0,
+        "delayed": 0,
+        "promised": 3,
+        "review": 17
+      },
+      "review": {
+        "reported_received": 0,
+        "delayed": 0,
+        "promised": 0,
+        "review": 20
+      }
+    },
+    "errors": [
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "The download link below has the coordinated floor plans, levels 2 to 6."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "There's a hold on the coordinated plans owing to a clash at the stairs."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "The package for OI-007 will be sent to you separately."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "No access to the project folder and the files are too big to email. Can't send them at the moment."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "The revised layouts came in too late for us to get these out as scheduled."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "We've issued 2, 3, 4, 5 and 6 to your team."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "We're issuing those to you at 3 today."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "Yep, I’ll drop the set at your trailer after the site walk."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "We'll get those across to you, just sorting out the file names."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "I put them in the folder you gave us. They're all there."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "I emailed you the full set yesterday around 4. Did it come through?"
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Still short the mechanical markups, so we're stuck on this one."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "The coordinated plans for L2–L6 went to you under transmittal 38."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "I'll share a download link with you once I'm back at my desk."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Those went out to you with the minutes last week."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "The latest grid change has put us two days behind on the floor plans."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Sorry for the slow reply, I sent those to you on Tuesday."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "You'll get the lot from me on Friday, PDF and CAD."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "No luck getting the drawings to you yet. Your mail server keeps bouncing them back."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "I’m going to upload all five to your folder tonight."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Alder floor plans are on the project site now, all requested levels. You can pull them anytime."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "I couriered the complete set to you Friday."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "OI-007 is in the shared drive and ready for you to download."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "The issue date for OI-007 has slipped to Monday."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "re-sent to your email just now, all 5 in one pdf"
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Upload failed again. I can't get these over to you."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "We missed the noon cutoff for getting you the drawings."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "Yes, I’ll see that you get a copy."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "You’ve got access now. The whole package is under Shared Drawings."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Hi, attached are the coordinated plans for floors 2 through 6. Thanks."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "can do, i'll fire those over in a bit"
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "I’ll put the coordinated plans on Procore for you first thing Monday."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Architect has asked us to hold off issuing until further notice."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "We’ll have the coordinated floor plans for levels 2 to 6 in your inbox by Thursday."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "Our office will email you the drawings before lunch."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Check your inbox please, I sent the plans in two emails due to size."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "You were copied on our issue of the full package last night."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "We dropped a paper copy of all five plans at your site office before lunch."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "We had to push the release back a week."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "Count on us to send you all five plans this afternoon."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "All five are up in your Procore folder now."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "These are overdue on our end. My apologies."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Just forwarded you the lot."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "Will forward shortly, thanks."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Not going to have those to you on time, unfortunately."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "I'll get you the entire package in the morning."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "I'll send 2 and 3 before noon and the other three to you by 4."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Our coordinator is off sick and there's no one else here who can publish the set."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "We'll resend the complete set to your new address."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Our PDF export keeps dropping the notes, which is holding up the package."
+      }
+    ]
+  }
+}

@@ -1,0 +1,868 @@
+{
+  "total": 80,
+  "preselected": {
+    "id": "OI-015",
+    "item": "Consolidated submission comments",
+    "project": "Project Alder",
+    "status": "Open"
+  },
+  "exposed_regression": false,
+  "sha256": {
+    "reply-comments.tsv": "5c69205012463bf71d7b7a3c507407c55b2c5e075bbf7422473cefc75c87c709",
+    "reply-training.tsv": "4446d21553ff07a410eab2d8d856d0d3d682eff31f074ad527342f6834090de7",
+    "replies.py": "412d518fb9fc8ce16b744e3c73ae01e94fb8f6b7d1870c3d087d0447622781b0",
+    "benchmark.py": "ca9c081523325f6b4e862195594fa69aa7e12264714834e99a3a661338e62b16"
+  },
+  "matches_frozen": true,
+  "model": {
+    "correct": 24,
+    "suggestions": 4,
+    "correct_suggestions": 4,
+    "false_delivery": 0,
+    "by_class": {
+      "reported_received": {
+        "correct": 1,
+        "total": 20
+      },
+      "delayed": {
+        "correct": 3,
+        "total": 20
+      },
+      "promised": {
+        "correct": 0,
+        "total": 20
+      },
+      "review": {
+        "correct": 20,
+        "total": 20
+      }
+    },
+    "confusion": {
+      "reported_received": {
+        "reported_received": 1,
+        "delayed": 0,
+        "promised": 0,
+        "review": 19
+      },
+      "delayed": {
+        "reported_received": 0,
+        "delayed": 3,
+        "promised": 0,
+        "review": 17
+      },
+      "promised": {
+        "reported_received": 0,
+        "delayed": 0,
+        "promised": 0,
+        "review": 20
+      },
+      "review": {
+        "reported_received": 0,
+        "delayed": 0,
+        "promised": 0,
+        "review": 20
+      }
+    },
+    "errors": [
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Friday is no longer achievable for the comments. I'll update the programme once I've spoken to the trades."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Just checking you got the consolidated comments we sent you last Thursday?"
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Please see attached for OI-015. The native file is there too in case you need to filter by trade."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "Happy to help. We'll have a copy delivered to the Alder site office for you by lunchtime."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "Hi all, I'll include our combined comments in tomorrow's formal return to you."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "I'm going to email you the full spreadsheet once I'm back at my desk this afternoon."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "Expect the complete set in your inbox at noon. I'll copy in the site team."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "The consolidated comments have been released to your team in the common data environment. No further comments from us."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Hi, we can't release the consolidated sheet until the lead designer signs it off."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "I know I said close of play yesterday. It didn't go out and we're still sorting the clashes."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "You have my word we'll get the lot back to you before the end of the week."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Sent through as requested. Thanks."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "First thing Monday I'll drop a printed set at your office."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Hi, we've issued the full comments back to you on the same transmittal as the revised drawings."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "The missing drainage drawings are holding up our comments. Can you chase those please?"
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "You now have access to the consolidated submission comments in the Alder shared drive, under Design / Returns."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "We won't make today's issue of the combined comments. The facade review is still outstanding."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "Thanks for chasing. I will get this over to you straight after lunch."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Morning, the consolidated return went out to everyone on this thread at 8.30 today. Could you check your junk folder?"
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "Leave it with me, I'll send it on."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "Yes, we'll upload the combined register to your folder tomorrow morning."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "You'll have our full return by close of business today."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "There's a stop on issuing OI-015 while commercial review the change notice."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Comments pack is ready but the portal keeps rejecting it and we have no other approved way to issue."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "Confirmed for Friday – the complete comments pack will go out to everyone on this chain."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Hi team, please find attached our consolidated submission comments for Alder. Regards, Sam"
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "At least another week on top of the agreed turnaround for this one, sorry."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "We've had to put this one on the back burner until the client confirms the scope of the resubmission."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "The lift contractor hasn't responded, so we're stuck on the consolidation."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Morning, we missed the cut-off for the Alder comments last night."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Comments enclosed, including the two entries we discussed on site."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "All done and sent to you. Let me know if there's any trouble opening the spreadsheet."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "Will forward as a single PDF by 4 pm."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Afraid the consolidated return is going to be late. Two reviewers are off site."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "We emailed the full set to you yesterday just after the coordination call."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Alder / OI-015 – uploaded to your incoming folder under transmittal 036 this afternoon."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "All disciplines are covered in the attached comments register. That closes out OI-015 from our side."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "The final marked-up schedule of comments is attached to this reply."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "The final file is ready. I'll share the download link with you in a minute."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Attached is the combined response from our civils, structures and services teams. Please use this version for OI-015."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Quick heads-up, our issue date has slipped from the 12th to the 15th."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Sorry for the mix-up. I've re-sent you the correct consolidated file in a separate email."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "Our document controller will issue OI-015 to you on the next transmittal."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "I can confirm the submission comments will be released to your team on 6 May."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "We will resubmit the corrected consolidated comments to you tonight."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "I forwarded the final register to your document controller before lunch and copied you in."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "We hit a snag with the file permissions this morning and we're unable to send the register out."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Please flag OI-015 as overdue in the minutes. It's with us."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "We've booked the issue slot and will put the consolidated comments on the client portal at 10:00."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "I sent it on Monday but it bounced back. I still can't get it through to your mailbox."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "I'll send you the consolidated comments before the site meeting on Wednesday."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Yesterday's deadline for OI-015 has passed and we still haven't got a complete set. Apologies."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "We're finishing off the last few notes now and we'll circulate the consolidated sheet this afternoon."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "The link below takes you to the signed-off consolidated submission comments. It's open to your project team."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "I dropped a hard copy of the complete pack at your site office this morning, marked for your attention."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "I'll send both the Excel and PDF versions of OI-015 to you before I leave today. Cheers."
+      }
+    ]
+  },
+  "baseline": {
+    "correct": 51,
+    "suggestions": 50,
+    "correct_suggestions": 39,
+    "false_delivery": 4,
+    "by_class": {
+      "reported_received": {
+        "correct": 15,
+        "total": 20
+      },
+      "delayed": {
+        "correct": 4,
+        "total": 20
+      },
+      "promised": {
+        "correct": 20,
+        "total": 20
+      },
+      "review": {
+        "correct": 12,
+        "total": 20
+      }
+    },
+    "confusion": {
+      "reported_received": {
+        "reported_received": 15,
+        "delayed": 0,
+        "promised": 0,
+        "review": 5
+      },
+      "delayed": {
+        "reported_received": 0,
+        "delayed": 4,
+        "promised": 3,
+        "review": 13
+      },
+      "promised": {
+        "reported_received": 0,
+        "delayed": 0,
+        "promised": 20,
+        "review": 0
+      },
+      "review": {
+        "reported_received": 4,
+        "delayed": 0,
+        "promised": 4,
+        "review": 12
+      }
+    },
+    "errors": [
+      {
+        "expected": "review",
+        "predicted": "reported_received",
+        "text": "All trades have now sent their comments to me."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "promised",
+        "text": "Friday is no longer achievable for the comments. I'll update the programme once I've spoken to the trades."
+      },
+      {
+        "expected": "review",
+        "predicted": "reported_received",
+        "text": "The attachment is our draft for discussion, with provisional notes in yellow."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Just checking you got the consolidated comments we sent you last Thursday?"
+      },
+      {
+        "expected": "review",
+        "predicted": "promised",
+        "text": "We should be able to get it to you on Friday if the review goes well."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "The consolidated comments have been released to your team in the common data environment. No further comments from us."
+      },
+      {
+        "expected": "review",
+        "predicted": "reported_received",
+        "text": "Attached are the mechanical comments only. The combined register is a separate item."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "I know I said close of play yesterday. It didn't go out and we're still sorting the clashes."
+      },
+      {
+        "expected": "review",
+        "predicted": "promised",
+        "text": "We're aiming for a return early next week, subject to internal review."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "The missing drainage drawings are holding up our comments. Can you chase those please?"
+      },
+      {
+        "expected": "review",
+        "predicted": "promised",
+        "text": "I'll let you know by three when we can issue the consolidated set."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "promised",
+        "text": "We won't make today's issue of the combined comments. The facade review is still outstanding."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Morning, the consolidated return went out to everyone on this thread at 8.30 today. Could you check your junk folder?"
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "There's a stop on issuing OI-015 while commercial review the change notice."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Comments pack is ready but the portal keeps rejecting it and we have no other approved way to issue."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "At least another week on top of the agreed turnaround for this one, sorry."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "We've had to put this one on the back burner until the client confirms the scope of the resubmission."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "The lift contractor hasn't responded, so we're stuck on the consolidation."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Morning, we missed the cut-off for the Alder comments last night."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "All done and sent to you. Let me know if there's any trouble opening the spreadsheet."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "promised",
+        "text": "Afraid the consolidated return is going to be late. Two reviewers are off site."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Quick heads-up, our issue date has slipped from the 12th to the 15th."
+      },
+      {
+        "expected": "review",
+        "predicted": "promised",
+        "text": "We'll finish collating all the comments by tomorrow."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "We hit a snag with the file permissions this morning and we're unable to send the register out."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Sorry, this is running a couple of days behind programme."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Please flag OI-015 as overdue in the minutes. It's with us."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Yesterday's deadline for OI-015 has passed and we still haven't got a complete set. Apologies."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "The link below takes you to the signed-off consolidated submission comments. It's open to your project team."
+      },
+      {
+        "expected": "review",
+        "predicted": "reported_received",
+        "text": "I've forwarded your email to the design manager for action."
+      }
+    ]
+  },
+  "whole_message": {
+    "correct": 26,
+    "suggestions": 6,
+    "correct_suggestions": 6,
+    "false_delivery": 0,
+    "by_class": {
+      "reported_received": {
+        "correct": 1,
+        "total": 20
+      },
+      "delayed": {
+        "correct": 4,
+        "total": 20
+      },
+      "promised": {
+        "correct": 1,
+        "total": 20
+      },
+      "review": {
+        "correct": 20,
+        "total": 20
+      }
+    },
+    "confusion": {
+      "reported_received": {
+        "reported_received": 1,
+        "delayed": 0,
+        "promised": 0,
+        "review": 19
+      },
+      "delayed": {
+        "reported_received": 0,
+        "delayed": 4,
+        "promised": 0,
+        "review": 16
+      },
+      "promised": {
+        "reported_received": 0,
+        "delayed": 0,
+        "promised": 1,
+        "review": 19
+      },
+      "review": {
+        "reported_received": 0,
+        "delayed": 0,
+        "promised": 0,
+        "review": 20
+      }
+    },
+    "errors": [
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Friday is no longer achievable for the comments. I'll update the programme once I've spoken to the trades."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Just checking you got the consolidated comments we sent you last Thursday?"
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Please see attached for OI-015. The native file is there too in case you need to filter by trade."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "Happy to help. We'll have a copy delivered to the Alder site office for you by lunchtime."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "Hi all, I'll include our combined comments in tomorrow's formal return to you."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "I'm going to email you the full spreadsheet once I'm back at my desk this afternoon."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "The consolidated comments have been released to your team in the common data environment. No further comments from us."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Hi, we can't release the consolidated sheet until the lead designer signs it off."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "I know I said close of play yesterday. It didn't go out and we're still sorting the clashes."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "You have my word we'll get the lot back to you before the end of the week."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Sent through as requested. Thanks."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "First thing Monday I'll drop a printed set at your office."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Hi, we've issued the full comments back to you on the same transmittal as the revised drawings."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "The missing drainage drawings are holding up our comments. Can you chase those please?"
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "You now have access to the consolidated submission comments in the Alder shared drive, under Design / Returns."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "Thanks for chasing. I will get this over to you straight after lunch."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Morning, the consolidated return went out to everyone on this thread at 8.30 today. Could you check your junk folder?"
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "Leave it with me, I'll send it on."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "Yes, we'll upload the combined register to your folder tomorrow morning."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "You'll have our full return by close of business today."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "There's a stop on issuing OI-015 while commercial review the change notice."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Comments pack is ready but the portal keeps rejecting it and we have no other approved way to issue."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "Confirmed for Friday – the complete comments pack will go out to everyone on this chain."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Hi team, please find attached our consolidated submission comments for Alder. Regards, Sam"
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "At least another week on top of the agreed turnaround for this one, sorry."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "We've had to put this one on the back burner until the client confirms the scope of the resubmission."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "The lift contractor hasn't responded, so we're stuck on the consolidation."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Morning, we missed the cut-off for the Alder comments last night."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Comments enclosed, including the two entries we discussed on site."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "All done and sent to you. Let me know if there's any trouble opening the spreadsheet."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "Will forward as a single PDF by 4 pm."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Afraid the consolidated return is going to be late. Two reviewers are off site."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "We emailed the full set to you yesterday just after the coordination call."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Alder / OI-015 – uploaded to your incoming folder under transmittal 036 this afternoon."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "All disciplines are covered in the attached comments register. That closes out OI-015 from our side."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "The final marked-up schedule of comments is attached to this reply."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "The final file is ready. I'll share the download link with you in a minute."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Attached is the combined response from our civils, structures and services teams. Please use this version for OI-015."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Quick heads-up, our issue date has slipped from the 12th to the 15th."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Sorry for the mix-up. I've re-sent you the correct consolidated file in a separate email."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "Our document controller will issue OI-015 to you on the next transmittal."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "I can confirm the submission comments will be released to your team on 6 May."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "We will resubmit the corrected consolidated comments to you tonight."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "I forwarded the final register to your document controller before lunch and copied you in."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "We hit a snag with the file permissions this morning and we're unable to send the register out."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Please flag OI-015 as overdue in the minutes. It's with us."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "We've booked the issue slot and will put the consolidated comments on the client portal at 10:00."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "I sent it on Monday but it bounced back. I still can't get it through to your mailbox."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "I'll send you the consolidated comments before the site meeting on Wednesday."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Yesterday's deadline for OI-015 has passed and we still haven't got a complete set. Apologies."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "We're finishing off the last few notes now and we'll circulate the consolidated sheet this afternoon."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "The link below takes you to the signed-off consolidated submission comments. It's open to your project team."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "I dropped a hard copy of the complete pack at your site office this morning, marked for your attention."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "I'll send both the Excel and PDF versions of OI-015 to you before I leave today. Cheers."
+      }
+    ]
+  }
+}

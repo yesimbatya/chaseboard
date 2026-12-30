@@ -1,0 +1,497 @@
+{
+  "total": 40,
+  "training": 176,
+  "model": {
+    "correct": 27,
+    "suggestions": 17,
+    "correct_suggestions": 17,
+    "false_delivery": 0,
+    "by_class": {
+      "reported_received": {
+        "correct": 6,
+        "total": 10
+      },
+      "delayed": {
+        "correct": 5,
+        "total": 10
+      },
+      "promised": {
+        "correct": 6,
+        "total": 10
+      },
+      "review": {
+        "correct": 10,
+        "total": 10
+      }
+    },
+    "confusion": {
+      "reported_received": {
+        "reported_received": 6,
+        "delayed": 0,
+        "promised": 0,
+        "review": 4
+      },
+      "delayed": {
+        "reported_received": 0,
+        "delayed": 5,
+        "promised": 0,
+        "review": 5
+      },
+      "promised": {
+        "reported_received": 0,
+        "delayed": 0,
+        "promised": 6,
+        "review": 4
+      },
+      "review": {
+        "reported_received": 0,
+        "delayed": 0,
+        "promised": 0,
+        "review": 10
+      }
+    },
+    "errors": [
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Sorry for the wait. The revised grading plan is attached now."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "There's a mistake in the plan. It's going to take longer than expected."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Check your inbox. I forwarded the signed copy a few minutes ago."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "The file is up on the project site and ready to download."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "I won't be able to get this to you today."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "Count on us for the revised plan by Thursday."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "No luck getting the file out today. Our upload keeps failing."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "All pages of the revised plan are attached, including the last one."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "I've set aside this afternoon to finish it. I'll send it by 5."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "Thanks for the reminder. I'll upload it after lunch today."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Still waiting on a signature, so we missed the deadline."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "We've had to push this one back again."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "The plan is ready. We'll share it with everyone at 3 pm today."
+      }
+    ]
+  },
+  "baseline": {
+    "correct": 27,
+    "suggestions": 27,
+    "correct_suggestions": 20,
+    "false_delivery": 2,
+    "by_class": {
+      "reported_received": {
+        "correct": 7,
+        "total": 10
+      },
+      "delayed": {
+        "correct": 4,
+        "total": 10
+      },
+      "promised": {
+        "correct": 9,
+        "total": 10
+      },
+      "review": {
+        "correct": 7,
+        "total": 10
+      }
+    },
+    "confusion": {
+      "reported_received": {
+        "reported_received": 7,
+        "delayed": 1,
+        "promised": 1,
+        "review": 1
+      },
+      "delayed": {
+        "reported_received": 0,
+        "delayed": 4,
+        "promised": 2,
+        "review": 4
+      },
+      "promised": {
+        "reported_received": 0,
+        "delayed": 0,
+        "promised": 9,
+        "review": 1
+      },
+      "review": {
+        "reported_received": 2,
+        "delayed": 0,
+        "promised": 1,
+        "review": 7
+      }
+    },
+    "errors": [
+      {
+        "expected": "reported_received",
+        "predicted": "delayed",
+        "text": "Sorry for the wait. The revised grading plan is attached now."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "promised",
+        "text": "There's a mistake in the plan. It's going to take longer than expected."
+      },
+      {
+        "expected": "review",
+        "predicted": "reported_received",
+        "text": "I've sent the meeting notes you asked for."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "promised",
+        "text": "I've attached the revised grading plan to this email."
+      },
+      {
+        "expected": "review",
+        "predicted": "promised",
+        "text": "Thanks, I'll check with the team."
+      },
+      {
+        "expected": "review",
+        "predicted": "reported_received",
+        "text": "Only the cover page is attached for now."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "Sending you the final copy first thing Monday."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "The file is up on the project site and ready to download."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "promised",
+        "text": "I won't be able to get this to you today."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "The revised plan is behind schedule and I don't have a new date yet."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "No luck getting the file out today. Our upload keeps failing."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "We've had to push this one back again."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Sorry, we need another couple of days."
+      }
+    ]
+  },
+  "raw_classifier": {
+    "correct": 24,
+    "suggestions": 29,
+    "correct_suggestions": 21,
+    "false_delivery": 5,
+    "by_class": {
+      "reported_received": {
+        "correct": 8,
+        "total": 10
+      },
+      "delayed": {
+        "correct": 6,
+        "total": 10
+      },
+      "promised": {
+        "correct": 7,
+        "total": 10
+      },
+      "review": {
+        "correct": 3,
+        "total": 10
+      }
+    },
+    "confusion": {
+      "reported_received": {
+        "reported_received": 8,
+        "delayed": 0,
+        "promised": 0,
+        "review": 2
+      },
+      "delayed": {
+        "reported_received": 0,
+        "delayed": 6,
+        "promised": 1,
+        "review": 3
+      },
+      "promised": {
+        "reported_received": 0,
+        "delayed": 0,
+        "promised": 7,
+        "review": 3
+      },
+      "review": {
+        "reported_received": 5,
+        "delayed": 0,
+        "promised": 2,
+        "review": 3
+      }
+    },
+    "errors": [
+      {
+        "expected": "review",
+        "predicted": "promised",
+        "text": "It's ready on my laptop."
+      },
+      {
+        "expected": "review",
+        "predicted": "reported_received",
+        "text": "Plan attached. Actually, please ignore that file, it's the wrong one."
+      },
+      {
+        "expected": "review",
+        "predicted": "reported_received",
+        "text": "Did the attachment come through?"
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "I'll put the file in the shared folder tonight."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "promised",
+        "text": "There's a mistake in the plan. It's going to take longer than expected."
+      },
+      {
+        "expected": "review",
+        "predicted": "reported_received",
+        "text": "I've sent the meeting notes you asked for."
+      },
+      {
+        "expected": "review",
+        "predicted": "reported_received",
+        "text": "Only the cover page is attached for now."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "I sent you the full plan in a separate email today."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "The file is up on the project site and ready to download."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "I won't be able to get this to you today."
+      },
+      {
+        "expected": "review",
+        "predicted": "promised",
+        "text": "I could send it Thursday if the owner signs off."
+      },
+      {
+        "expected": "review",
+        "predicted": "reported_received",
+        "text": "That's the old plan I sent you, not the revised one."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "Count on us for the revised plan by Thursday."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "No luck getting the file out today. Our upload keeps failing."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "Thanks for the reminder. I'll upload it after lunch today."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "We've had to push this one back again."
+      }
+    ]
+  },
+  "whole_message": {
+    "correct": 27,
+    "suggestions": 17,
+    "correct_suggestions": 17,
+    "false_delivery": 0,
+    "by_class": {
+      "reported_received": {
+        "correct": 6,
+        "total": 10
+      },
+      "delayed": {
+        "correct": 5,
+        "total": 10
+      },
+      "promised": {
+        "correct": 6,
+        "total": 10
+      },
+      "review": {
+        "correct": 10,
+        "total": 10
+      }
+    },
+    "confusion": {
+      "reported_received": {
+        "reported_received": 6,
+        "delayed": 0,
+        "promised": 0,
+        "review": 4
+      },
+      "delayed": {
+        "reported_received": 0,
+        "delayed": 5,
+        "promised": 0,
+        "review": 5
+      },
+      "promised": {
+        "reported_received": 0,
+        "delayed": 0,
+        "promised": 6,
+        "review": 4
+      },
+      "review": {
+        "reported_received": 0,
+        "delayed": 0,
+        "promised": 0,
+        "review": 10
+      }
+    },
+    "errors": [
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Sorry for the wait. The revised grading plan is attached now."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "There's a mistake in the plan. It's going to take longer than expected."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "Check your inbox. I forwarded the signed copy a few minutes ago."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "The file is up on the project site and ready to download."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "I won't be able to get this to you today."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "Count on us for the revised plan by Thursday."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "No luck getting the file out today. Our upload keeps failing."
+      },
+      {
+        "expected": "reported_received",
+        "predicted": "review",
+        "text": "All pages of the revised plan are attached, including the last one."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "I've set aside this afternoon to finish it. I'll send it by 5."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "Thanks for the reminder. I'll upload it after lunch today."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "Still waiting on a signature, so we missed the deadline."
+      },
+      {
+        "expected": "delayed",
+        "predicted": "review",
+        "text": "We've had to push this one back again."
+      },
+      {
+        "expected": "promised",
+        "predicted": "review",
+        "text": "The plan is ready. We'll share it with everyone at 3 pm today."
+      }
+    ]
+  },
+  "preselected": {
+    "id": "OI-002",
+    "item": "Revised grading plan",
+    "status": "Open"
+  },
+  "sha256": {
+    "reply-blind.tsv": "391e28b442fe2a2f6adb6d185b775a3c100ddaa9abc5b932296ee5ad4c82287d",
+    "reply-training.tsv": "4446d21553ff07a410eab2d8d856d0d3d682eff31f074ad527342f6834090de7",
+    "replies.py": "412d518fb9fc8ce16b744e3c73ae01e94fb8f6b7d1870c3d087d0447622781b0"
+  }
+}

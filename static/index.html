@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Chaseboard · Project follow-ups</title>
+    <link rel="icon" type="image/svg+xml" href="/identity.svg" />
+    <link rel="preload" href="/inter.woff2" as="font" crossorigin />
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <input type="file" id="upload" accept=".xlsx" hidden />
+    <div id="shell"></div>
+    <main id="screen" tabindex="-1" aria-label="Review workspace"></main>
+    <dialog id="dialog"></dialog>
+    <div id="toast" role="status" hidden></div>
+    <div id="loading" hidden></div>
+    <noscript>Turn on JavaScript to use Chaseboard.</noscript>
+  </body>
+</html>
